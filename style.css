@@ -1,0 +1,32 @@
+body {
+    margin: 0;
+    padding: 0;
+
+    align-items: center;
+    color: #333;
+}
+
+
+.content {
+    background: #fff;
+    padding: 40px 60px;
+    text-align: center;
+
+}
+
+
+.content:hover {
+    transform: translateY(-5px);
+}
+
+h1 {
+   
+    color: #ff4d4d;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 1.2rem;
+    color: #555;
+    margin: 0;
+}
